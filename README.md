@@ -1,4 +1,4 @@
-# 🩺 Breast Ultrasound Classification — Depthwise CNN (MobileNetV2)
+#  Breast Ultrasound Classification — Depthwise CNN (MobileNetV2)
 
 Classification of breast ultrasound images into **benign**, **malignant**, and **normal** using MobileNetV2 — a depthwise separable CNN pretrained on ImageNet.
 
